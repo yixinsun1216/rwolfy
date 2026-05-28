@@ -1,0 +1,9 @@
+^rlib$
+^rwolf2[.]pdf$
+^slides/.*[.]html$
+^[.][.]Rcheck$
+^rwolfy[.]Rcheck$
+^rwolfy_[0-9.]+[.]tar[.]gz$
+^[.]github$
+^[.]gitignore$
+^STATA_COMPARISON[.]md$

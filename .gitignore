@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+*.tar.gz
+*.Rcheck/
+rlib/
+slides/*.html
+docs/
+rwolf2.pdf
+STATA_COMPARISON.md

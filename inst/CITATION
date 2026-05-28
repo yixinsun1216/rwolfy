@@ -1,0 +1,20 @@
+citHeader("To cite rwolfy in publications, use:")
+
+citEntry(
+  entry = "Manual",
+  title = "rwolfy: Romano-Wolf Stepdown Multiple Testing in R",
+  author = personList(person("Sunny", "Sun")),
+  year = "2026",
+  note = "R package version 0.1.0",
+  url = "https://github.com/yixinsun1216/rwolfy"
+)
+
+citHeader("The Stata command replicated by this package is:")
+
+citEntry(
+  entry = "Manual",
+  title = "rwolf2: A more flexible syntax to calculate Romano-Wolf stepdown p-values for multiple hypothesis testing",
+  author = personList(person("Damian", "Clarke")),
+  year = "2021",
+  url = "https://github.com/damiancclarke/rwolf2"
+)
